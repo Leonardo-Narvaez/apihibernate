@@ -29,6 +29,9 @@ public class Pelicula {
 
 	@Column(nullable = false)
 	private boolean disponible;
+	
+	@Column(nullable = false)
+	private double calificacion;
 
 	public Long getId() {
 		return id;
